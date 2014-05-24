@@ -1,11 +1,6 @@
-{| class="wikitable" width="100%"
-|style="vertical-align:top" width="25%"|
-'''Installation'''
+====Installation====
 * [[Eclipse 4.3 (Kepler)]]
-|style="vertical-align:top" width="25%"|
-'''Related Projects'''
+
+====Related Projects====
 * dLabPro Eclipse Plug-In
 * UASR
-|style="vertical-align:top" width="25%"|
-|style="vertical-align:top" width="25%"|
-|}
