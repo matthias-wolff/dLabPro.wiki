@@ -1,5 +1,5 @@
 ====Installation====
-* [[Installation Using Eclipse 4.3|Eclipse 4.3 (Kepler)]]
+* [[Installation Using Eclipse 4.3 (Kepler)|Eclipse 4.3 (Kepler)]]
 
 ====Related Projects====
 * dLabPro Eclipse Plug-In
