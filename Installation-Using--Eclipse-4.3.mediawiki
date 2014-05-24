@@ -1,1 +1,0 @@
-These installation instructions apply to the [http://www.eclipse.org/kepler/ Eclipse 4.3 IDE]. See  [[Command Line Installation]] for alternative instructions using command line tools only.
