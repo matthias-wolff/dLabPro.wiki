@@ -1,0 +1,4 @@
+-----
+Copyright 2013-2914 dLabPro contributors and others (see [[Copyright]])<br> 
+- Chair of System Theory and Speech Technology, TU Dresden
+- [https://www.tu-cottbus.de/fakultaet3/en/communications-engineering.html Chair of Communications Engineering, BTU Cottbus]
