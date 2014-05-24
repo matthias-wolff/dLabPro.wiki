@@ -1,5 +1,5 @@
 ==dLabPro Wiki==
-{| width="100%"
+{| class="Wikitable" width="100%"
 |style="vertical-align:top" width="25%"|
 '''Installation'''
 * [[Eclipse 4.3 (Kepler)]]
