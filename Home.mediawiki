@@ -1,1 +1,1 @@
-dLabPro is a signal processing and pattern recognition toolbox jointly developed by the [http://www.ias.et.tu-dresden.de Institute of Acoustics and Speech Communication] at TU Dresden and the [http://www.tu-cottbus.de/kommunikationstechnik Chair of Communications Engineering] of BTU Cottbus.
+dLabPro is a signal processing and pattern recognition toolbox developed by the [http://www.ias.et.tu-dresden.de Institute of Acoustics and Speech Communication] at TU Dresden and the [http://www.tu-cottbus.de/kommunikationstechnik Chair of Communications Engineering] of BTU Cottbus.
