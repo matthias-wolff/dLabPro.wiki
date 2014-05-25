@@ -1,9 +1,9 @@
 These installation instructions apply to the [http://www.eclipse.org/kepler/ Eclipse 4.3 IDE]. See  [[Command Line Installation]] for alternative instructions using command line tools only.
 
 ====Prerequisites====
-The following plugins must be installed:
+The following Eclipse plugins must be installed:
 * a GIT or SVN team provider
-* [http://www.eclipse.org/cdt/ Eclipse CDT (C/C++ Development Tooling)]
+* [http://www.eclipse.org/cdt/ CDT (C/C++ Development Tooling)]
 On Windows a GNU C/C++ compiler (e.&nbsp;g. part of [http://www.mingw.org MinGW]) is required, too.
 
 ====Project Setup====
