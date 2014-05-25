@@ -2,7 +2,7 @@
 * [https://www-docs.tu-cottbus.de/kommunikationstechnik/btuauth/Manuals/dLabPro dLabPro Manual]
 
 ====Installation====
-* /TODO: Stable Release (Binaries)/
+* /TODO: Stable release (Binaries)/
 * [[Installation Using Eclipse 4.3 (Kepler)|Using Eclipse 4.3 (Kepler)]] (Sources)
 * /TODO: Using command line tools (Sources)/
 
