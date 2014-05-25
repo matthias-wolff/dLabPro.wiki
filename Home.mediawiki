@@ -2,8 +2,9 @@
 * [https://www-docs.tu-cottbus.de/kommunikationstechnik/btuauth/Manuals/dLabPro dLabPro Manual]
 
 ====Installation====
-* Stable Release (Binaries)
+* /TODO: Stable Release (Binaries)/
 * [[Installation Using Eclipse 4.3 (Kepler)|Using Eclipse 4.3 (Kepler)]] (Sources)
+* /TODO: Using command line tools (Sources)/
 
 ====Related Projects====
 * [https://github.com/matthias-wolff/dLabPro-Plugin dLabPro Eclipse Plug-In]
