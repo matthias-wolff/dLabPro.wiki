@@ -2,5 +2,5 @@
 * [[Installation Using Eclipse 4.3 (Kepler)|Eclipse 4.3 (Kepler)]]
 
 ====Related Projects====
-* dLabPro Eclipse Plug-In
-* UASR
+* [https://github.com/matthias-wolff/dLabPro-Plugin dLabPro Eclipse Plug-In]
+* [https://github.com/matthias-wolff/UASR UASR]
