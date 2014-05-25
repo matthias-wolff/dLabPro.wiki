@@ -1,4 +1,5 @@
 ====Installation====
+* Stable Release (Binaries)
 * [[Installation Using Eclipse 4.3 (Kepler)|Eclipse 4.3 (Kepler)]] (Sources)
 
 ====Related Projects====
