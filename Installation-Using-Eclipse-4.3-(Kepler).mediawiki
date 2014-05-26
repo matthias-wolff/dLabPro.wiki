@@ -53,4 +53,5 @@ On Windows a GNU C/C++ compiler (e.&nbsp;g. part of [http://www.mingw.org MinGW]
 * in the outline view right-click the entries CLEANALL, DEBUG, and RELEASE and select "Add make Target"
 
 ====Build====
-/TODO:.../
+* "Make Target" view
+** double click DEBUG or RELEASE
