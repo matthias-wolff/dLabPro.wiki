@@ -9,7 +9,8 @@ On Windows a GNU C/C++ compiler (e.&nbsp;g. part of [http://www.mingw.org MinGW]
 ====Project Setup====
 =====1. Environment Variables (optional!)=====
 * MACHINE: unique identifier of the machine type (e.g. "x86_win64"); useful if the workspace is located on a network drive and you compile for different machines
-* DLABPRO_HOME: dLabPro home folder
+* DLABPRO_HOME: dLabPro home Folder
+* Consider adding the dLabPro binary folder (.../workspace/dLabPro/bin.release) to your path.
 
 =====1. Check-out=====
 '''1a) GIT'''
