@@ -13,7 +13,7 @@ On Windows a GNU C/C++ compiler (e.&nbsp;g. part of [http://www.mingw.org MinGW]
 * Consider adding the dLabPro binary folder (.../workspace/dLabPro/bin.release) to your path.
 
 =====2. Check-out=====
-'''1a) GIT'''
+'''2a) GIT'''
 * in Eclipse: Window / Show View / Other..., "Git Repositories", <code>Ok</code>
 * "Git Repositories" view
 ** "Clone a GIT repository"
@@ -35,7 +35,7 @@ On Windows a GNU C/C++ compiler (e.&nbsp;g. part of [http://www.mingw.org MinGW]
 ** proceed with 3.
 - ''or'' -
 
-'''1b) SVN'''
+'''2b) SVN'''
 * /TODO:.../
 
 =====3. Configure the CDT Project=====
