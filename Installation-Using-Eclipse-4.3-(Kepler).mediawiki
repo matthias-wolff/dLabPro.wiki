@@ -7,7 +7,11 @@ The following Eclipse plugins must be installed:
 On Windows a GNU C/C++ compiler (e.&nbsp;g. part of [http://www.mingw.org MinGW]) is required, too.
 
 ====Project Setup====
-/TODO:.../
+=====1. Check-out=====
+'''1a) GIT'''
+* in Eclipse: Window / Show View / Other..., "Git Repositories", <code>Ok</code>
+* in Git Repositories view: "Clone a GIT repository"; URI: https://github.com/matthias-wolff/dLabPro.git, <code>Next></code>
+* 
 
 ====Build====
 /TODO:.../
