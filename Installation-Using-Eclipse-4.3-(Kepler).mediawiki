@@ -11,19 +11,35 @@ On Windows a GNU C/C++ compiler (e.&nbsp;g. part of [http://www.mingw.org MinGW]
 '''1a) GIT'''
 * in Eclipse: Window / Show View / Other..., "Git Repositories", <code>Ok</code>
 * "Git Repositories" view: "Clone a GIT repository"
-* "Source Git Repository" page: URI = https://github.com/matthias-wolff/dLabPro.git, GitHub credentials, <code>Next></code>
-* "Branch Selection" page: uncheck everything but "master", <code>Next></code>
-* "Local Destination" page: Directory = (workspace)/dLabPro, <code>Finish</code> 
-* in Eclipse: File / New / Project..., "C Project", <code>Next></code>
-* "C Project" page: Project name = "dLabPro", proceed with 2.
+* "Source Git Repository" page
+** URI: https://github.com/matthias-wolff/dLabPro.git
+** GitHub credentials
+** <code>Next></code>
+* "Branch Selection" page
+** uncheck everything but "master"
+** <code>Next></code>
+* "Local Destination" page
+** Directory: (workspace)/dLabPro
+** <code>Finish</code> 
+* in Eclipse: File / New / Project...
+** "C Project"
+** <code>Next></code>
+* "C Project" page
+** Project name: "dLabPro"
+** proceed with 2.
 - ''or'' -
 
 '''1b) SVN'''
 * /TODO:.../
 
 =====2. Configure the CDT Project=====
-* "C Project" page: Project type = Executable / Empty Project, Toolchains: MinGW GCC or other appropriate, <code>Next></code>
-* "Select Configurations" page: uncheck "Debug", <code>Finish</code>
+* "C Project" page
+** Project type: Executable / Empty Project
+** Toolchains: Linux GCC, MinGW GCC, or any other appropriate
+** <code>Next></code>
+* "Select Configurations" page
+** uncheck "Debug"
+** <code>Finish</code>
 * Project / Properties / C/C++ Build / Manage Configurations...
 ** Rename "Release" to "Makefile", <code>Ok</code>
 * Project / Properties / C/C++ Build / Tool Chain Editor 
