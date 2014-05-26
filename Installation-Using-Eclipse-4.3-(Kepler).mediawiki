@@ -10,7 +10,7 @@ On Windows you need a GNU C/C++ compiler (e.&nbsp;g. part of [http://www.mingw.o
 =====1. Environment Variables (optional!)=====
 * MACHINE: unique identifier of the machine type (e.g. "x86_win64"); useful if the workspace is located on a network drive and you compile for different machines
 * DLABPRO_HOME: dLabPro home folder
-* Add the dLabPro binary folder ([...]/workspace/dLabPro/bin.release) to your path.
+* Add the dLabPro binary folder ([workspace]/dLabPro/bin.release) to your path.
 
 =====2. Check-out=====
 '''2a) GIT'''
@@ -25,7 +25,7 @@ On Windows you need a GNU C/C++ compiler (e.&nbsp;g. part of [http://www.mingw.o
 ** uncheck everything but "master"
 ** <code>Next></code>
 * "Local Destination" page
-** Directory: [...]/workspace/dLabPro
+** Directory: [workspace]/dLabPro
 ** <code>Finish</code> 
 * in Eclipse: File / New / Project...
 ** "C Project"
