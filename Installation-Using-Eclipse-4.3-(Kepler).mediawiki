@@ -10,8 +10,10 @@ On Windows a GNU C/C++ compiler (e.&nbsp;g. part of [http://www.mingw.org MinGW]
 =====1. Check-out=====
 '''1a) GIT'''
 * in Eclipse: Window / Show View / Other..., "Git Repositories", <code>Ok</code>
-* in Git Repositories view: "Clone a GIT repository"; URI: https://github.com/matthias-wolff/dLabPro.git, <code>Next></code>
-* 
+* in "Git Repositories" view: "Clone a GIT repository"
+* in "Source Git Repository" page: URI = https://github.com/matthias-wolff/dLabPro.git, Github credentials, <code>Next></code>
+* in "Branch Selection" page: uncheck everything but "master", <code>Next></code>
+* in "Local Destination" page: Directory = (workspace)/dLabPro
 
 ====Build====
 /TODO:.../
