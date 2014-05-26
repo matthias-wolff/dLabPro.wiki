@@ -33,7 +33,7 @@ On Windows a GNU C/C++ compiler (e.&nbsp;g. part of [http://www.mingw.org MinGW]
 
 =====3. Add Build Targets=====
 * Open dLabPro/Makefile
-* in the outline view right click the entries CLEANALL, DEBUG, and RELEASE and select "Add make Target"
+* in the outline view right-click the entries CLEANALL, DEBUG, and RELEASE and select "Add make Target"
 
 ====Build====
 /TODO:.../
