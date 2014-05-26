@@ -12,7 +12,7 @@ On Windows a GNU C/C++ compiler (e.&nbsp;g. part of [http://www.mingw.org MinGW]
 * DLABPRO_HOME: dLabPro home Folder
 * Consider adding the dLabPro binary folder (.../workspace/dLabPro/bin.release) to your path.
 
-=====1. Check-out=====
+=====2. Check-out=====
 '''1a) GIT'''
 * in Eclipse: Window / Show View / Other..., "Git Repositories", <code>Ok</code>
 * "Git Repositories" view
@@ -32,13 +32,13 @@ On Windows a GNU C/C++ compiler (e.&nbsp;g. part of [http://www.mingw.org MinGW]
 ** <code>Next></code>
 * "C Project" page
 ** Project name: "dLabPro"
-** proceed with 2.
+** proceed with 3.
 - ''or'' -
 
 '''1b) SVN'''
 * /TODO:.../
 
-=====2. Configure the CDT Project=====
+=====3. Configure the CDT Project=====
 * "C Project" page
 ** Project type: Executable / Empty Project
 ** Toolchains: Linux GCC, MinGW GCC, or any other appropriate
@@ -53,7 +53,7 @@ On Windows a GNU C/C++ compiler (e.&nbsp;g. part of [http://www.mingw.org MinGW]
 * Project / Properties / C/C++ Build 
 ** Uncheck: Generate Makefiles automatically, <code>Ok</code>
 
-=====3. Add Build Targets=====
+=====4. Add Build Targets=====
 * Open dLabPro/Makefile
 * in the outline view right-click the entries CLEANALL, DEBUG, and RELEASE and select "Add make Target"
 
