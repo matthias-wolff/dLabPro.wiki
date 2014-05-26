@@ -4,7 +4,7 @@ These installation instructions apply to the [http://www.eclipse.org/kepler/ Ecl
 The following Eclipse plugins must be installed:
 * a GIT or SVN team Provider,
 * [http://www.eclipse.org/cdt/ CDT (C/C++ Development Tooling)].
-On Windows a GNU C/C++ compiler (e.&nbsp;g. part of [http://www.mingw.org MinGW]) is required, too.
+On Windows you Need a GNU C/C++ compiler (e.&nbsp;g. part of [http://www.mingw.org MinGW]).
 
 ====Project Setup====
 =====1. Environment Variables (optional!)=====
