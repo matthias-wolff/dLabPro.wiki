@@ -5,7 +5,7 @@
 ====Installation====
 * /TODO: Stable release (Binaries)/
 * [[Installation Using Eclipse 4.3 (Kepler)|Using Eclipse 4.3 (Kepler)]] (Sources)
-* /TODO: Using command line tools (Sources)/
+* [[Command Line Installation|Using command line tools]] (Sources)
 
 ====Related Projects====
 * [https://github.com/matthias-wolff/dLabPro-Plugin dLabPro Eclipse Plug-In]
