@@ -3,7 +3,7 @@
 * [https://www-docs.tu-cottbus.de/kommunikationstechnik/public/manuals/dLabPro/tutorials dLabPro Tutorial]
 
 ====Installation====
-* /TODO: Stable release (Binaries)/
+* [https://github.com/matthias-wolff/dLabPro/releases Pre-release] (Binaries, Sources)
 * [[Installation Using Eclipse 4.3 (Kepler)|Using Eclipse 4.3 (Kepler)]] (Sources)
 * [[Command Line Installation|Using command line tools]] (Sources)
 
