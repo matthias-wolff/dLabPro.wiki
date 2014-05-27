@@ -47,11 +47,15 @@ On Windows you need a Gnu C/C++ compiler (e.&nbsp;g. part of [http://www.mingw.o
 ** uncheck "Debug"
 ** <code>Finish</code>
 * Project / Properties / C/C++ Build / Manage Configurations...
-** Rename "Release" to "Makefile", <code>Ok</code>
+** Rename "Release" to "Makefile"
+** <code>Ok</code>
 * Project / Properties / C/C++ Build / Tool Chain Editor 
-** Current Builder: Gnu Make Builder, <code>Ok</code>
+** Current Builder: Gnu Make Builder
+** <code>Ok</code>
 * Project / Properties / C/C++ Build 
-** Uncheck: Generate Makefiles automatically, <code>Ok</code>
+** uncheck "Generate Makefiles automatically"
+** Build Directory: "${workspace_loc:/dLabPro}"
+** <code>Ok</code>
 
 =====4. Add Build Targets=====
 * Open dLabPro/Makefile
@@ -59,4 +63,4 @@ On Windows you need a Gnu C/C++ compiler (e.&nbsp;g. part of [http://www.mingw.o
 
 ====Build====
 * "Make Target" view
-** double click DEBUG or RELEASE
+** double-click CLEANALL, DEBUG, or RELEASE
