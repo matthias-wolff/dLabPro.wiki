@@ -29,9 +29,9 @@ You need:
 | add the dLabPro binary folder <tt>&lt;workspace_loc&gt;/dLabPro/bin.release</tt>
 |}
 =====2. Check-out=====
-Using GIT (2a) - ''or'' - SVN (2b):
+Using Git (2a) - ''or'' - SVN (2b):
 
-======2a) GIT======
+======2a) Git======
 * in Eclipse: Window / Show View / Other...
 ** select Git / Git Repositories
 ** <code>Ok</code>
