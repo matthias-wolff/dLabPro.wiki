@@ -6,4 +6,23 @@ The following tools are needed:
 * a C/C++ compiler (preferrably [http://gcc.gnu.org GCC]),
 * a make tool (preferrably [http://www.gnu.org/software/make/ GNU make]).
 
-====X====
+====Project Setup====
+=====1. Environment Variables (optional!)=====
+* MACHINE: unique identifier of the machine type (e.g. "x86_win64"); useful if the workspace is located on a network drive and you compile for different machines
+* DLABPRO_HOME: dLabPro home folder
+* Add the dLabPro binary folder <tt>&lt;workspace&gt;/dLabPro/bin.release</tt> to your path.
+
+=====2. Check-out=====
+Using GIT (2a) - ''or'' - SVN (2b):
+
+======2a) GIT======
+  cd <workspace>
+  git /TODO:.../
+
+======2b) SVN======
+  cd <workspace>
+  svn co /TODO:.../
+
+====Build====
+  cd <workspace>/dLabPro
+  make -sk -f Makefile RELEASE
