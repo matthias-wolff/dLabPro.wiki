@@ -11,7 +11,7 @@ On Windows you need a Gnu C/C++ compiler (e.&nbsp;g. part of [http://www.mingw.o
 =====1. Environment Variables (optional!)=====
 * MACHINE: unique identifier of the machine type (e.g. "x86_win64"); useful if the workspace is located on a network drive and you compile for different machines
 * DLABPRO_HOME: dLabPro home folder
-* Add the dLabPro binary folder ([workspace]/dLabPro/bin.release) to your path.
+* Add the dLabPro binary folder <tt>[workspace]/dLabPro/bin.release</tt> to your path.
 
 =====2. Check-out=====
 Using GIT (2a) - ''or'' - SVN (2b):
