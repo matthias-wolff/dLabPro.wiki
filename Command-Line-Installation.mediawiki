@@ -28,7 +28,7 @@ Using GIT (2a) - ''or'' - SVN (2b):
 
 ======2b) SVN======
   cd <workspace>
-  svn co /TODO:.../
+  svn co https://github.com/matthias-wolff/dLabPro/trunk dLabPro
 
 ====Build====
   cd <workspace>/dLabPro
