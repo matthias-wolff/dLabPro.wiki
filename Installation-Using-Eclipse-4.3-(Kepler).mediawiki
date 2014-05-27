@@ -14,7 +14,7 @@ On Windows you need a Gnu C/C++ compiler (e.&nbsp;g. part of [http://www.mingw.o
 * Add the dLabPro binary folder ([workspace]/dLabPro/bin.release) to your path.
 
 =====2. Check-out=====
-'''2a) GIT'''
+=======2a) GIT======
 * in Eclipse: Window / Show View / Other..., "Git Repositories", <code>Ok</code>
 * "Git Repositories" view
 ** "Clone a GIT repository"
@@ -29,17 +29,31 @@ On Windows you need a Gnu C/C++ compiler (e.&nbsp;g. part of [http://www.mingw.o
 ** Directory: [workspace]/dLabPro
 ** <code>Finish</code> 
 * in Eclipse: File / New / Project...
-** "C Project"
-** <code>Next></code>
-* "C Project" page
-** Project name: "dLabPro"
 ** proceed with 3.
 - ''or'' -
 
-'''2b) SVN'''
-* /TODO:.../
+======2b) SVN======
+* in Eclipse: File / New / Project...
+** SVN / Project from SVN
+** <code>Next></code>
+* "Enter Repository Location Information" page
+** URL: https://github.com/matthias-wolff/dLabPro
+** enter GitHub credentials
+** <code>Next></code>
+* "Select Resource" page
+** URL: https://github.com/matthias-wolff/dLabPro'''/trunk'''
+** <code>Finish</code>
+* "Check Out As" page
+** select "Check out as a Project using the New Project Wizard"
+** <code>Finish</code>
+* proceed with 3.
 
 =====3. Configure the CDT Project=====
+* "Select a wizard" page
+** select C/C++ / C Project
+** <code>Next></code>
+* "C Project" page
+** Project name: "dLabPro"
 * "C Project" page
 ** Project type: Executable / Empty Project
 ** Toolchains: Linux GCC, MinGW GCC, or any other appropriate
