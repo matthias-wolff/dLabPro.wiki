@@ -14,6 +14,8 @@ On Windows you need a Gnu C/C++ compiler (e.&nbsp;g. part of [http://www.mingw.o
 * Add the dLabPro binary folder ([workspace]/dLabPro/bin.release) to your path.
 
 =====2. Check-out=====
+Using GIT (2a) - ''or'' - SVN (2b):
+
 ======2a) GIT======
 * in Eclipse: Window / Show View / Other..., "Git Repositories", <code>Ok</code>
 * "Git Repositories" view
@@ -29,8 +31,7 @@ On Windows you need a Gnu C/C++ compiler (e.&nbsp;g. part of [http://www.mingw.o
 ** Directory: [workspace]/dLabPro
 ** <code>Finish</code> 
 * in Eclipse: File / New / Project...
-** proceed with 3.
-- ''or'' -
+* proceed with 3.
 
 ======2b) SVN======
 * in Eclipse: File / New / Project...
