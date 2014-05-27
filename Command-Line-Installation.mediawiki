@@ -24,7 +24,7 @@ Using GIT (2a) - ''or'' - SVN (2b):
 
 ======2a) GIT======
   cd <workspace>
-  git /TODO:.../
+  git clone https://github.com/matthias-wolff/dLabPro.git dLabPro
 
 ======2b) SVN======
   cd <workspace>
