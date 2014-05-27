@@ -14,7 +14,7 @@ On Windows you need a Gnu C/C++ compiler (e.&nbsp;g. part of [http://www.mingw.o
 * Add the dLabPro binary folder ([workspace]/dLabPro/bin.release) to your path.
 
 =====2. Check-out=====
-=======2a) GIT======
+======2a) GIT======
 * in Eclipse: Window / Show View / Other..., "Git Repositories", <code>Ok</code>
 * "Git Repositories" view
 ** "Clone a GIT repository"
