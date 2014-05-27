@@ -71,7 +71,7 @@ Using GIT (2a) - ''or'' - SVN (2b):
 ** <code>Ok</code>
 * Project / Properties / C/C++ Build 
 ** uncheck: Generate Makefiles automatically
-** Build Directory: ${workspace_loc:/dLabPro}
+** Build Directory: ${workspace_loc:/dLabPro}/
 ** <code>Ok</code>
 
 =====4. Add Build Targets=====
