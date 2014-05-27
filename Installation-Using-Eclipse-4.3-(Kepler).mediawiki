@@ -1,23 +1,32 @@
 These installation instructions apply to the [http://www.eclipse.org/kepler/ Eclipse 4.3 IDE]. See  [[Command Line Installation]] for alternative instructions using command line tools only.
 
 ====Prerequisites====
-The following Eclipse plugins must be installed:
-* a GIT or SVN team Provider (required),
-* [http://www.eclipse.org/cdt/ CDT (C/C++ Development Tooling)] (required),
-* [https://www-docs.tu-cottbus.de/kommunikationstechnik/public/updatesite dLabPro Plug-In] (optional).
-On Windows you need a Gnu C/C++ compiler (e.&nbsp;g. part of [http://www.mingw.org MinGW]).
+You need:
+{|
+!colspan="2"|Software
+|-
+| GCC (on Windows e.g. part of [http://www.mingw.org MinGW]) || required
+|-
+!colspan="2"|Eclipse Plug-Ins
+|-
+| Git or SVN team provider || required
+|-
+| [http://www.eclipse.org/cdt/ CDT (C/C++ Development Tooling)] || required
+|-
+| [https://www-docs.tu-cottbus.de/kommunikationstechnik/public/updatesite dLabPro Plug-In] || optional
+|}
 
 ====Project Setup====
-=====1. Environment Variables=====
+=====1. Set/Modify Environment Variables=====
 {|
 | <tt>MACHINE</tt> || optional
 | unique identifier of the machine type (e.g. "x86_win64"); useful if the workspace is located on a network drive and you compile for different machines
 |-
 | <tt>DLABPRO_HOME</tt> || optional
-| dLabPro home Folder
+| dLabPro home folder <tt>&lt;workspace_loc&gt;/dLabPro</tt>
 |-
 | <tt>PATH</tt> || recommended
-| add the dLabPro binary folder <tt>&lt;workspace&gt;/dLabPro/bin.release</tt>
+| add the dLabPro binary folder <tt>&lt;workspace_loc&gt;/dLabPro/bin.release</tt>
 |}
 =====2. Check-out=====
 Using GIT (2a) - ''or'' - SVN (2b):
