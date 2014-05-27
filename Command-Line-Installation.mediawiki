@@ -20,16 +20,16 @@ The following tools are needed:
 |}
 
 =====2. Check-out=====
-Using GIT (2a) - ''or'' - SVN (2b):
+Using Git (2a) - ''or'' - SVN (2b):
 
-======2a) GIT======
-  cd <workspace>
+======2a) Git======
+  cd <workspace_loc>
   git clone https://github.com/matthias-wolff/dLabPro.git dLabPro
 
 ======2b) SVN======
-  cd <workspace>
+  cd <workspace_loc>
   svn co https://github.com/matthias-wolff/dLabPro/trunk dLabPro
 
 ====Build====
-  cd <workspace>/dLabPro
+  cd <workspace_loc>/dLabPro
   make -sk -f Makefile RELEASE
