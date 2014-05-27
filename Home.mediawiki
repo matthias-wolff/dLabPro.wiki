@@ -1,6 +1,6 @@
 ====Manuals====
 * [https://www-docs.tu-cottbus.de/kommunikationstechnik/public/manuals/dLabPro Manual]
-* [https://www-docs.tu-cottbus.de/kommunikationstechnik/public/manuals/dLabPro/tutorials dLabPro Tutorial]
+* [https://www-docs.tu-cottbus.de/kommunikationstechnik/public/manuals/dLabPro/tutorials/index.html dLabPro Tutorial]
 
 ====Installation====
 * /TODO: Stable release (Binaries)/
