@@ -9,4 +9,4 @@ Please follow the step:
   - `msys-base`
 4. On the left side switch to `All Packages` and mark the following packages for installation:
   - `pthread`
-5. Install MinGW by Menu -> `Installation` -> `Apply Changes`
+5. Install MinGW by Menu > `Installation` > `Apply Changes`
