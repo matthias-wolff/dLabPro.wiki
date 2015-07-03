@@ -3,6 +3,7 @@
 * [https://www-docs.tu-cottbus.de/kommunikationstechnik/public/dLabPro/manual/tutorials dLabPro Tutorial]
 
 ====Installation====
+* [[Installation and Configuration of MinGW]]
 * [https://github.com/matthias-wolff/dLabPro/releases Pre-release] (Binaries, Sources)
 * [[Installation Using Eclipse 4.3 (Kepler)|Using Eclipse 4.3 (Kepler)]] (Sources)
 * [[Command Line Installation|Using command line tools]] (Sources)
