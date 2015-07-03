@@ -3,7 +3,7 @@ These installation instructions use command line tools only. See [[Installation 
 ====Prerequisites====
 The following tools are needed:
 * an SVN command line client,
-* a C/C++ compiler (preferrably [http://gcc.gnu.org GCC] - for MinGW see [[Installation and Configuration of MinGW]]),
+* a C/C++ compiler (preferrably [http://gcc.gnu.org GCC] -- see [[Installation and Configuration of MinGW]]),
 * a make tool (preferrably [http://www.gnu.org/software/make/ GNU make]).
 
 ====Project Setup====
