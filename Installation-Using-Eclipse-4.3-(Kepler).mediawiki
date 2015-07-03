@@ -9,11 +9,11 @@ You need:
 |-
 !colspan="3"|Eclipse Plug-Ins
 |-
-| Git or SVN team provider || required
+| Git or SVN team provider || required ||
 |-
-| [http://www.eclipse.org/cdt/ CDT (C/C++ Development Tooling)] || required
+| [http://www.eclipse.org/cdt/ CDT (C/C++ Development Tooling)] || required ||
 |-
-| [https://www-docs.tu-cottbus.de/kommunikationstechnik/public/updatesite dLabPro Plug-In] || optional
+| [https://www-docs.tu-cottbus.de/kommunikationstechnik/public/updatesite dLabPro Plug-In] || optional ||
 |}
 
 ====Project Setup====
