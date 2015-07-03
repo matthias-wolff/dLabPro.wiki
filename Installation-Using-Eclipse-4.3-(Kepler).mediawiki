@@ -3,11 +3,11 @@ These installation instructions apply to the [http://www.eclipse.org/kepler/ Ecl
 ====Prerequisites====
 You need:
 {|
-!colspan="2"|Software
+!colspan="3"|Software 
 |-
-| GCC (on Windows e.g. part of [http://www.mingw.org MinGW]) || required
+| GCC (on Windows e.g. part of [http://www.mingw.org MinGW]) || required || see [[Installation and Configuration of MinGW]]
 |-
-!colspan="2"|Eclipse Plug-Ins
+!colspan="3"|Eclipse Plug-Ins
 |-
 | Git or SVN team provider || required
 |-
