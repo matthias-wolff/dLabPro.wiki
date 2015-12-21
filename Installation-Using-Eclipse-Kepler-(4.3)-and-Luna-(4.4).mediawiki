@@ -1,4 +1,4 @@
-These installation instructions apply to the Eclipse [http://www.eclipse.org/kepler/ Kepler (4.3)] and [http://www.eclipse.org/luna/ Luna (4.4)] IDEs. See "[[Installation Using Eclipse]]" for instructions for current versions or [[Command Line Installation]] for alternative instructions using command line tools only.
+These installation instructions apply to the Eclipse [http://www.eclipse.org/kepler/ Kepler (4.3)] and [http://www.eclipse.org/luna/ Luna (4.4)] IDEs. See [[Installation Using Eclipse]] for instructions for current versions or [[Command Line Installation]] for alternative instructions using command line tools only.
 
 ====Prerequisites====
 You need:
