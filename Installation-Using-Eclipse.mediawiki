@@ -1,4 +1,4 @@
-These installation instructions apply to the Eclipse [http://www.eclipse.org/mars/ Mars (4.5)] and [http://www.eclipse.org/neon/ Neon (4.6)] IDEs. See  "[[Installation Using Eclipse Kepler (4.3)/Luna (4.4)]]" for instructions for legacy versions or [[Command Line Installation]] for alternative instructions using command line tools only.
+These installation instructions apply to the Eclipse [http://www.eclipse.org/mars/ Mars (4.5)] and [http://www.eclipse.org/neon/ Neon (4.6)] IDEs. See  [[Installation Using Eclipse Kepler (4.3) and Luna (4.4)]] for instructions for legacy versions or [[Command Line Installation]] for alternative instructions using command line tools only.
 
 ====Prerequisites====
 You need:
