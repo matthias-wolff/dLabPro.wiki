@@ -96,7 +96,7 @@ Using Git (2a) - ''or'' - SVN (2b):
 * for incremental builds (optional):
 ** Make Target view
 *** make sure that tool button "Hide Empty Folders" is unchecked
-*** right click tree item dLabPro/programs/dlabpro, select "New..." and create make targets CLEANALL, DEBUG, and RELEASE
+*** right-click tree item dLabPro/programs/dlabpro, select "New..." and create make targets CLEANALL, DEBUG, and RELEASE
 *** optionally: repeat the last step for the tree items dLabPro/programs/dcg and dLabPro/programs/recognizer
 
 ====Build====
