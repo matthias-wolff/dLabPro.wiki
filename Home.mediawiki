@@ -10,4 +10,4 @@
 
 ====Related Projects====
 * [https://github.com/matthias-wolff/dLabPro-Plugin dLabPro Eclipse Plug-In]
-* [https://github.com/matthias-wolff/UASR UASR]
+* [https://github.com/matthias-wolff/UASR/wiki UASR]
