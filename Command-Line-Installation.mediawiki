@@ -1,4 +1,4 @@
-These installation instructions use command line tools only. See "[[Installation Using Eclipse]]" for instructions how to setup an Eclipse workspace.
+These installation instructions use command line tools only. See [[Installation Using Eclipse]] for instructions how to setup an Eclipse workspace.
 
 ====Prerequisites====
 The following tools are needed:
