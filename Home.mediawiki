@@ -3,7 +3,6 @@
 * [https://rawgit.com/matthias-wolff/dLabPro/master/manual/tutorials/index.html dLabPro Tutorial]
 
 ====Installation====
-* [[Windows: Installation and Configuration of MinGW]]
 * [https://github.com/matthias-wolff/dLabPro/releases Pre-release] (Binaries, Sources)
 * [[Installation Using Eclipse|Using Eclipse]] (Sources)
 * [[Command Line Installation|Using command line tools]] (Sources)
