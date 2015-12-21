@@ -5,7 +5,7 @@
 ====Installation====
 * [[Windows: Installation and Configuration of MinGW]]
 * [https://github.com/matthias-wolff/dLabPro/releases Pre-release] (Binaries, Sources)
-* [[Installation Using Eclipse 4.3 (Kepler)|Using Eclipse 4.3 (Kepler)]] (Sources)
+* [[Installation Using Eclipse|Using Eclipse]] (Sources)
 * [[Command Line Installation|Using command line tools]] (Sources)
 
 ====Related Projects====
