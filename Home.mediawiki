@@ -1,6 +1,6 @@
 ====Manuals====
 * [https://rawgit.com/matthias-wolff/dLabPro/master/manual/index.html Manual]
-* [https://rawgit.com/matthias-wolff/dLabPro/master/manual/tutorials dLabPro Tutorial]
+* [https://rawgit.com/matthias-wolff/dLabPro/master/manual/tutorials/index.html dLabPro Tutorial]
 
 ====Installation====
 * [[Installation and Configuration of MinGW]]
