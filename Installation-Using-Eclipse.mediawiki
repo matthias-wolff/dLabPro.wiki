@@ -72,22 +72,9 @@ Using Git (2a) - ''or'' - SVN (2b):
 ** <code>Next></code>
 * C Project page
 ** Project name: dLabPro
-** Project type: Executable / Empty Project
+** Project type: Makefile project / Empty Project
 ** Toolchains: Linux GCC, MinGW GCC, or any other appropriate
-** <code>Next></code>
-* Select Configurations page
-** uncheck: Debug
 ** <code>Finish</code>
-* Project / Properties / C/C++ Build / Manage Configurations...
-** Rename "Release" to "Makefile"
-** <code>Ok</code>
-* Project / Properties / C/C++ Build / Tool Chain Editor 
-** Current Builder: Gnu Make Builder
-** <code>Ok</code>
-* Project / Properties / C/C++ Build 
-** uncheck: Generate Makefiles automatically
-** Build Directory: ${workspace_loc:/dLabPro}/
-** <code>Ok</code>
 
 =====4. Add Build Targets=====
 * for full build:
