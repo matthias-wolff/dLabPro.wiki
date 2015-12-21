@@ -5,7 +5,7 @@ You need:
 {|
 !colspan="3"|Software 
 |-
-| GCC (on Windows e.g. part of [http://www.mingw.org MinGW]) || required || see [[Windows: Installation and Configuration of MinGW|Installation and Configuration of MinGW]]
+| GCC (on Windows e.g. part of [http://www.mingw.org MinGW]) || required || see [[Windows: Installation and Configuration of MinGW]]
 |-
 !colspan="3"|Eclipse Plug-Ins
 |-
