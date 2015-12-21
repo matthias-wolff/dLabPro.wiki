@@ -8,5 +8,5 @@ Please follow the step:
   - `mingw32-gcc-g++`
   - `msys-base`
 4. On the left side switch to `All Packages` and mark the following packages for installation:
-  - `mingw32-pthreads-w32` with Class `dev`
+  - `mingw32-pthreads-w32` (Class `dev`)
 5. Install MinGW by Menu > `Installation` > `Apply Changes`
