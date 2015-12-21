@@ -101,5 +101,5 @@ Using Git (2a) - ''or'' - SVN (2b):
 
 ====Build====
 * Make Target view
-** full build: double-click tree item dLabPro/CLEANALL, dLabPro/DEBUG, or dLabPro/RELEASE
+** full build: double-click tree item dLabPro/DEBUG or dLabPro/RELEASE
 ** incremental build: double-click tree item dLabPro/dlabpro/DEBUG or dLabPro/dlabpro/RELEASE
